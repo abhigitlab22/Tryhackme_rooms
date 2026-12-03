@@ -30,5 +30,38 @@ Welcome to my offensive security repository! Here I document my methodology, too
 - **Focus:** Multi-stage web exploitation and privilege escalation.
 - **Key Takeaways:** Combined thorough web enumeration, vulnerability chaining, and post-exploitation enumeration to compromise the target system end-to-end.
 
+### 6. RootMe 
+
+-**Difficulty:** Easy  
+-**Category:** Web Exploitation | Linux | Privilege Escalation 
+
+## Overview
+
+Completed the RootMe CTF room, exploring fundamental penetration-testing techniques involving network reconnaissance, web directory enumeration, file-upload vulnerabilities, reverse shells, and Linux privilege escalation.
+
+## Skills Practised
+
+- Network scanning and service enumeration
+- Web directory brute-forcing
+- File-upload vulnerability analysis
+- Reverse shell establishment
+- Linux filesystem enumeration
+- SUID permission analysis
+- Linux privilege escalation
+
+## Tools Used
+
+- Nmap
+- Gobuster
+- Netcat
+- Linux Terminal
+- GTFOBins
+- Kali Linux / TryHackMe AttackBox
+
+## Key Takeaways
+
+Gained practical experience identifying web application vulnerabilities, understanding remote shell access, analysing Linux permissions, and recognising security misconfigurations that can lead to privilege escalation.
+
+
 ## 🔗 Profiles
 - **TryHackMe Profile:** https://tryhackme.com/p/ethicalhack226?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=700e47357dde&utm_source=copy&share_date=2026-11-16&sharerId=6a831f0d3cb794353e0ca16e
