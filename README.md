@@ -7,18 +7,12 @@ A collection of hands-on Capture The Flag (CTF) write-ups documenting my learnin
 ```text
 TryHackMe_Rooms/
 ├── README.md
-├── Brute-It/
-│   └── README.md
-├── Brooklyn-Nine-Nine/
-│   └── README.md
-├── Bounty-Hacker/
-│   └── README.md
-├── VulnNet-Active/
-│   └── README.md
-├── VulnNet-Endgame/
-│   └── README.md
-└── RootMe/
-    └── README.md
+├── Brute-It.md
+├── Brooklyn-Nine-Nine.md
+├── Bounty-Hacker.md
+├── VulnNet-Active.md
+├── VulnNet-Endgame.md
+└── RootMe.md
 ```
 
 ## Completed Rooms
