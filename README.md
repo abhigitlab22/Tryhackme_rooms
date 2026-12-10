@@ -19,12 +19,12 @@ TryHackMe_Rooms/
 
 | Room | Main Topics | Write-up |
 |---|---|---|
-| Brute It | Web enumeration, password auditing, SSH keys, Linux privilege escalation | [Open write-up](Brute-It/README.md) |
-| Brooklyn Nine-Nine | FTP, steganography, Linux privilege escalation | [Open write-up](Brooklyn-Nine-Nine/README.md) |
-| Bounty Hacker | FTP, SSH authentication, Linux privilege escalation | [Open write-up](Bounty-Hacker/README.md) |
-| VulnNet: Active | SMB, Active Directory, Kerberoasting, AS-REP roasting | [Open write-up](VulnNet-Active/README.md) |
-| VulnNet: Endgame | Web enumeration, vulnerability chaining, post-exploitation | [Open write-up](VulnNet-Endgame/README.md) |
-| RootMe | Web exploitation, file uploads, reverse shells, SUID | [Open write-up](RootMe/README.md) |
+| Brute It | Web enumeration, password auditing, SSH keys, Linux privilege escalation | [Open write-up](brute_it.md) |
+| Brooklyn Nine-Nine | FTP, steganography, Linux privilege escalation | [Open write-up](brooklyn_nine_nine.md) |
+| Bounty Hacker | FTP, SSH authentication, Linux privilege escalation | [Open write-up](bounty_hacker.md) |
+| VulnNet: Active | SMB, Active Directory, Kerberoasting, AS-REP roasting | [Open write-up](vulnet_active.md) |
+| VulnNet: Endgame | Web enumeration, vulnerability chaining, post-exploitation | [Open write-up](vulNet_endgame.md) |
+| RootMe | Web exploitation, file uploads, reverse shells, SUID | [Open write-up](Rootme.md) |
 
 ## Tools & Skills Practised
 
