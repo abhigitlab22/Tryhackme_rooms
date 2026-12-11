@@ -13,6 +13,8 @@ TryHackMe_Rooms/
 ├── VulnNet-Active.md
 ├── VulnNet-Endgame.md
 └── RootMe.md
+    SimpleCTF.md
+
 ```
 
 ## Completed Rooms
@@ -25,6 +27,7 @@ TryHackMe_Rooms/
 | VulnNet: Active | SMB, Active Directory, Kerberoasting, AS-REP roasting | [Open write-up](vulnet_active.md) |
 | VulnNet: Endgame | Web enumeration, vulnerability chaining, post-exploitation | [Open write-up](vulNet_endgame.md) |
 | RootMe | Web exploitation, file uploads, reverse shells, SUID | [Open write-up](Rootme.md) |
+|Simple CTF|FTP Enumeration, Web Exploitation, Credential Discovery, Linux Privilege Escalation | [Open write-up](SimpleCTF.md)|
 
 ## Tools & Skills Practised
 
@@ -34,6 +37,7 @@ TryHackMe_Rooms/
 - **Linux security:** Filesystem and permission enumeration, SUID, `sudo`, privilege escalation
 - **Windows security:** SMB enumeration, Active Directory reconnaissance, Kerberos attack concepts
 - **Post-exploitation:** Shell access, account and permission analysis, attack-path documentation
+- **FTP-enumeration:** Identify misconfigurations, gain access, examine the information for useful clues
 
 ## What Each Write-up Contains
 
