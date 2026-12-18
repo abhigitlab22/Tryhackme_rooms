@@ -13,7 +13,8 @@ TryHackMe_Rooms/
 ├── VulnNet-Active.md
 ├── VulnNet-Endgame.md
 └── RootMe.md
-    SimpleCTF.md
+└── SimpleCTF.md
+└── CheeseCTF.md
 
 ```
 
@@ -28,6 +29,9 @@ TryHackMe_Rooms/
 | VulnNet: Endgame | Web enumeration, vulnerability chaining, post-exploitation | [Open write-up](vulNet_endgame.md) |
 | RootMe | Web exploitation, file uploads, reverse shells, SUID | [Open write-up](Rootme.md) |
 |Simple CTF|FTP Enumeration, Web Exploitation, Credential Discovery, Linux Privilege Escalation | [Open write-up](SimpleCTF.md)|
+|Cheese CTF|Local File Inclusion, PHP filter-chain Remote Code Execution,SSH authorized key abuse, SUID binary exploitation, Directory and web-page enumeration | [Open write-up](CheeseCTF.md)|
+
+
 
 ## Tools & Skills Practised
 
@@ -38,6 +42,9 @@ TryHackMe_Rooms/
 - **Windows security:** SMB enumeration, Active Directory reconnaissance, Kerberos attack concepts
 - **Post-exploitation:** Shell access, account and permission analysis, attack-path documentation
 - **FTP-enumeration:** Identify misconfigurations, gain access, examine the information for useful clues
+- **Local File Inclusion:** Path traversal, sensitive file disclosure, log poisoning
+- **PHP filter-chain Remote Code Execution:** Stream wrapper manipulation, base64 encoding chains, arbitrary code execution
+- **SSH authorized key abuse:** Public key injection, `~/.ssh/authorized_keys` persistence, passwordless remote access
 
 ## What Each Write-up Contains
 
